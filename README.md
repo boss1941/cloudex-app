@@ -14,14 +14,6 @@ Manage different accounts, switch between them effortlessly, and take a break wi
 - **Developer-Focused Experience** — Designed with developers and multitasking workflows in mind.
 - **All-in-One Workspace** — Keep your accounts and entertainment together in one place.
 
-## 🎮 Play While You Code
-
-Coding doesn't have to be nonstop.
-
-Cloudex includes built-in games that let you take quick breaks between tasks, debug sessions, and commits.
-
-No need to open another application just to have a little fun.
-
 ## 🖥️ Screenshots
 
 <img width="1315" height="775" alt="image" src="https://github.com/user-attachments/assets/4126ee5c-6a84-4dc7-9f04-d566fc2d33a8" />
@@ -32,7 +24,7 @@ No need to open another application just to have a little fun.
 2. Install or extract the application.
 3. Launch Cloudex.
 4. Add your accounts.
-5. Start using your workspace and enjoy the built-in games.
+5. Start using your workspace and enjoy the built-in games while you wait for you project to be analyzed.
 
 ## 🛠️ Development
 
