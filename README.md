@@ -24,7 +24,7 @@ No need to open another application just to have a little fun.
 
 ## 🖥️ Screenshots
 
-*Coming soon.*
+<img width="1315" height="775" alt="image" src="https://github.com/user-attachments/assets/4126ee5c-6a84-4dc7-9f04-d566fc2d33a8" />
 
 ## 🚀 Getting Started
 
