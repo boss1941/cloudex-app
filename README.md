@@ -24,7 +24,7 @@ Manage different accounts, switch between them effortlessly, and take a break wi
 2. Install or extract the application.
 3. Launch Cloudex.
 4. Add your accounts.
-5. Start using your workspace and enjoy the built-in games while you wait for you project to be analyzed.
+5. Start using your workspace and enjoy the built-in minigames while you wait for you project to be analyzed.
 
 ## 🛠️ Development
 
